@@ -1,0 +1,47 @@
+name: KOSIS Tourism Statistics Auto Update
+
+on:
+  schedule:
+    - cron: "23 21 * * 0"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/fetch_kosis.py"
+      - ".github/workflows/kosis-update.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kosis-tourism-update
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect latest nationwide tourism statistics
+        env:
+          KOSIS_API_KEY: ${{ secrets.KOSIS_API_KEY }}
+          KOSIS_ORG_ID: ${{ vars.KOSIS_ORG_ID }}
+          KOSIS_TBL_ID: ${{ vars.KOSIS_TBL_ID }}
+          KOSIS_START_YEAR: ${{ vars.KOSIS_START_YEAR }}
+          KOSIS_NATION_FILTER: ${{ vars.KOSIS_NATION_FILTER }}
+        run: python scripts/fetch_kosis.py
+      - name: Commit updated statistics
+        run: |
+          if [[ -n "$(git status --porcelain data/)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/tourism_stats.csv data/tourism_dashboard.json data/kosis_raw.json
+            git commit -m "Update tourism statistics from KOSIS"
+            git push
+          else
+            echo "No data changes."
+          fi
