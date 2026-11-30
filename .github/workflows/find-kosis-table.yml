@@ -1,11 +1,10 @@
 name: Find KOSIS Tourism Statistics Table
 on:
+  push:
+    paths:
+      - "scripts/find_kosis_table.py"
+      - ".github/workflows/find-kosis-table.yml"
   workflow_dispatch:
-    inputs:
-      search_term:
-        description: KOSIS table keyword
-        required: true
-        default: 관광사업체 업종별 주요지표
 permissions:
   contents: write
 jobs:
@@ -16,15 +15,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Search KOSIS table metadata
+      - name: Search KOSIS tourism table metadata
         env:
           KOSIS_API_KEY: ${{ secrets.KOSIS_API_KEY }}
-          KOSIS_SEARCH_TERM: ${{ inputs.search_term }}
         run: python scripts/find_kosis_table.py
       - name: Commit candidate list
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add data/kosis_table_candidates.json
           git commit -m "Save KOSIS tourism table search candidates" || echo "No changes"
           git push
