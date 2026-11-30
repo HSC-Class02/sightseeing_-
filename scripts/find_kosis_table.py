@@ -19,6 +19,10 @@ for term in TERMS:
     try: data=json.loads(raw)
     except Exception: raise SystemExit("KOSIS returned non-JSON for "+term+": "+raw[:500])
     if isinstance(data,dict):
+        # KOSIS err=30 means this keyword has no matches; try the next keyword.
+        if str(data.get("err",""))=="30":
+            print("No KOSIS matches for keyword: "+term)
+            continue
         raise SystemExit("KOSIS search error for "+term+": "+json.dumps(data,ensure_ascii=False)[:1000])
     if not isinstance(data,list):
         raise SystemExit("Unexpected KOSIS response for "+term)
@@ -29,6 +33,8 @@ for term in TERMS:
         item["matched_keywords"]=sorted(set(item.get("matched_keywords",[])+[term]))
         all_rows[key]=item
 candidates=sorted(all_rows.values(),key=lambda x:(x.get("ORG_NM",""),x.get("TBL_NM","")))
+if not candidates:
+    raise SystemExit("No candidate tables returned for any keyword. Identify the exact table ID using KOSIS integrated search or table URL generator.")
 out=Path("data/kosis_table_candidates.json")
 out.parent.mkdir(exist_ok=True)
 out.write_text(json.dumps({"search_terms":TERMS,"candidate_count":len(candidates),"candidates":candidates},ensure_ascii=False,indent=2),encoding="utf-8")
