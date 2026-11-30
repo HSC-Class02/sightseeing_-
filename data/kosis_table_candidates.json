@@ -1,0 +1,3947 @@
+{
+  "search_terms": [
+    "관광사업체",
+    "관광사업체조사",
+    "관광산업조사",
+    "관광사업체 업종별 주요지표"
+  ],
+  "candidate_count": 246,
+  "candidates": [
+    {
+      "ORG_ID": "462",
+      "ORG_NM": "건축공간연구원",
+      "TBL_ID": "DT_462001_019",
+      "TBL_NM": "향후 진출 또는 계획 중 업무 분야(복수응답)",
+      "STAT_ID": "2022016",
+      "STAT_NM": "건축서비스산업실태조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2021",
+      "END_PRD_DE": "2023",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=462&tblId=DT_462001_019",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=M1.1;M1_002.2;M1_002_001.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F05_32",
+      "TBL_NM": "강원도·산업·대표자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F05_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_32",
+      "TBL_NM": "강원도·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F01_32",
+      "TBL_NM": "강원도·산업·사업체구분별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F01_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_32",
+      "TBL_NM": "강원도·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F04_32",
+      "TBL_NM": "강원도·산업·종사상지위별 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F04_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F03_32",
+      "TBL_NM": "강원도·산업·종사자규모별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F03_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F06_32",
+      "TBL_NM": "강원도·산업·종사자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F06_32",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_211.3;211_21103.4;211_21103_A.5;211_21103_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F05_22",
+      "TBL_NM": "대구광역시·산업·대표자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F05_22",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_203.3;203_20303.4;203_20303_A.5;203_20303_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_22",
+      "TBL_NM": "대구광역시·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_22",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_203.3;203_20303.4;203_20303_A.5;203_20303_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F03_22",
+      "TBL_NM": "대구광역시·산업·종사자규모별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F03_22",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_203.3;203_20303.4;203_20303_A.5;203_20303_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F06_22",
+      "TBL_NM": "대구광역시·산업·종사자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F06_22",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_203.3;203_20303.4;203_20303_A.5;203_20303_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F05_21",
+      "TBL_NM": "부산광역시·산업·대표자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F05_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_21",
+      "TBL_NM": "부산광역시·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F01_21",
+      "TBL_NM": "부산광역시·산업·사업체구분별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F01_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_21",
+      "TBL_NM": "부산광역시·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F04_21",
+      "TBL_NM": "부산광역시·산업·종사상지위별 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F04_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F03_21",
+      "TBL_NM": "부산광역시·산업·종사자규모별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F03_21",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_202.3;202_20204.4;202_20204_A.5;202_20204_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F05_11",
+      "TBL_NM": "서울특별시·산업·대표자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F05_11",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_201.3;201_20105.4;201_20105_A.5;201_20105_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F01_11",
+      "TBL_NM": "서울특별시·산업·사업체구분별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F01_11",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_201.3;201_20105.4;201_20105_A.5;201_20105_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_11",
+      "TBL_NM": "서울특별시·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_11",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_201.3;201_20105.4;201_20105_A.5;201_20105_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_29",
+      "TBL_NM": "세종특별자치시·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_29",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_208.3;208_20801.4;208_20801_A.5;208_20801_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_29",
+      "TBL_NM": "세종특별자치시·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_29",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_208.3;208_20801.4;208_20801_A.5;208_20801_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F04_29",
+      "TBL_NM": "세종특별자치시·산업·종사상지위별 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F04_29",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_208.3;208_20801.4;208_20801_A.5;208_20801_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_26",
+      "TBL_NM": "울산광역시·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_26",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_207.3;207_20704.4;207_20704_A.5;207_20704_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F01_26",
+      "TBL_NM": "울산광역시·산업·사업체구분별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F01_26",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_207.3;207_20704.4;207_20704_A.5;207_20704_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_26",
+      "TBL_NM": "울산광역시·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_26",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_207.3;207_20704.4;207_20704_A.5;207_20704_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F03_26",
+      "TBL_NM": "울산광역시·산업·종사자규모별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F03_26",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_207.3;207_20704.4;207_20704_A.5;207_20704_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F05_23",
+      "TBL_NM": "인천광역시·산업·대표자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F05_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F07_23",
+      "TBL_NM": "인천광역시·산업·대표자연령대별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F07_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F01_23",
+      "TBL_NM": "인천광역시·산업·사업체구분별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F01_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F02_23",
+      "TBL_NM": "인천광역시·산업·조직형태별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F02_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F04_23",
+      "TBL_NM": "인천광역시·산업·종사상지위별 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F04_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F03_23",
+      "TBL_NM": "인천광역시·산업·종사자규모별 사업체수, 종사자수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F03_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_DT_1K52F06_23",
+      "TBL_NM": "인천광역시·산업·종사자성별 사업체수",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_DT_1K52F06_23",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_204.3;204_20403.4;204_20403_A.5;204_20403_A_11.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "101",
+      "ORG_NM": "국가데이터처",
+      "TBL_ID": "INH_1K52D06_33",
+      "TBL_NM": "충청북도·산업·종사자성별 사업체수(＇20~ )",
+      "STAT_ID": "1995026",
+      "STAT_NM": "전국사업체조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2023",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=101&tblId=INH_1K52D06_33",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=V.1;V_4.2;V_4_212.3;212_21203.4;212_21203_A.5;212_21203_A_1.6;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "114",
+      "ORG_NM": "농림축산식품부",
+      "TBL_ID": "DT_1E5201A",
+      "TBL_NM": "사업유형별 법인수",
+      "STAT_ID": "2016005",
+      "STAT_NM": "농업법인조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2018",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=114&tblId=DT_1E5201A",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=K1.1;K1_16.2;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026446",
+      "TBL_NM": "관광객이용시설업  연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026446",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026444",
+      "TBL_NM": "관광객이용시설업 고용형태별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026444",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026380",
+      "TBL_NM": "관광객이용시설업 대표자 성별",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026380",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026476",
+      "TBL_NM": "관광객이용시설업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026476",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026378",
+      "TBL_NM": "관광객이용시설업 사업체 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026378",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026383",
+      "TBL_NM": "관광객이용시설업 사업체 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026383",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026379",
+      "TBL_NM": "관광객이용시설업 설립연도",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026379",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026445",
+      "TBL_NM": "관광객이용시설업 성별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026445",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026474",
+      "TBL_NM": "관광객이용시설업 세부 항목별 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026474",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026423",
+      "TBL_NM": "관광객이용시설업 시설 투자비 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026423",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026454",
+      "TBL_NM": "관광객이용시설업 연간 신규 인력채용 및 퇴직 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026454",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026473",
+      "TBL_NM": "관광객이용시설업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026473",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026477",
+      "TBL_NM": "관광객이용시설업 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026477",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026424",
+      "TBL_NM": "관광객이용시설업 연간 평균 영업개월 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026424",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026449",
+      "TBL_NM": "관광객이용시설업 연령별 종사자 수(기타 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026449",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026447",
+      "TBL_NM": "관광객이용시설업 연령별 종사자 수(상용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026447",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026448",
+      "TBL_NM": "관광객이용시설업 연령별 종사자 수(임시 및 일용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026448",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026425",
+      "TBL_NM": "관광객이용시설업 영업개월 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026425",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026427",
+      "TBL_NM": "관광객이용시설업 영업시간 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026427",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026426",
+      "TBL_NM": "관광객이용시설업 일 평균 영업시간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026426",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026385",
+      "TBL_NM": "관광객이용시설업 자본금 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026385",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026442",
+      "TBL_NM": "관광객이용시설업 전체 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026442",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026382",
+      "TBL_NM": "관광객이용시설업 조직 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026382",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026381",
+      "TBL_NM": "관광객이용시설업 존속 기간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026381",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026443",
+      "TBL_NM": "관광객이용시설업 종사자 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026443",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026495",
+      "TBL_NM": "관광객이용시설업 총 매출액 대비 온라인 거래 매출액 비중",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026495",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026386",
+      "TBL_NM": "관광객이용시설업 평균 건물 연면적",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026386",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026422",
+      "TBL_NM": "관광객이용시설업 평균 시설 투자비",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026422",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026384",
+      "TBL_NM": "관광객이용시설업 평균 자본금",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026384",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026429",
+      "TBL_NM": "관광객이용시설업 휴무일 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026429",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026428",
+      "TBL_NM": "관광객이용시설업 휴무일 여부 / 월 평균 휴무일 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026428",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026062",
+      "TBL_NM": "관광사업체 고용형태별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026062",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026063",
+      "TBL_NM": "관광사업체 고용형태별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026063",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026071",
+      "TBL_NM": "관광사업체 기타 종사자 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026071",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026072",
+      "TBL_NM": "관광사업체 기타 종사자 연령별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026072",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025969",
+      "TBL_NM": "관광사업체 대표자 성별",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025969",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025970",
+      "TBL_NM": "관광사업체 대표자 성별(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025970",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026113",
+      "TBL_NM": "관광사업체 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026113",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026114",
+      "TBL_NM": "관광사업체 매출액 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026114",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025981",
+      "TBL_NM": "관광사업체 사업체 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025981",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025982",
+      "TBL_NM": "관광사업체 사업체 형태(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025982",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026067",
+      "TBL_NM": "관광사업체 상용근로자 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026067",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026068",
+      "TBL_NM": "관광사업체 상용근로자 연령별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026068",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025967",
+      "TBL_NM": "관광사업체 설립연도",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025967",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025968",
+      "TBL_NM": "관광사업체 설립연도(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025968",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026098",
+      "TBL_NM": "관광사업체 성별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026098",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026099",
+      "TBL_NM": "관광사업체 성별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026099",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026025",
+      "TBL_NM": "관광사업체 시설 투자비 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026025",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026026",
+      "TBL_NM": "관광사업체 시설 투자비 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026026",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026089",
+      "TBL_NM": "관광사업체 연간 신규 인력채용 및 퇴직 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026089",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026090",
+      "TBL_NM": "관광사업체 연간 신규 인력채용 및 퇴직 현황(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026090",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026111",
+      "TBL_NM": "관광사업체 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026111",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026112",
+      "TBL_NM": "관광사업체 연간 총 매출액(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026112",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026115",
+      "TBL_NM": "관광사업체 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026115",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026116",
+      "TBL_NM": "관광사업체 연간 총 이용/참가자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026116",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026029",
+      "TBL_NM": "관광사업체 연간 평균 영업개월 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026029",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026030",
+      "TBL_NM": "관광사업체 연간 평균 영업개월 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026030",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030732",
+      "TBL_NM": "관광사업체 연령별 무급가족 종사자수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030732",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030730",
+      "TBL_NM": "관광사업체 연령별 자영업자 종사자수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030730",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030731",
+      "TBL_NM": "관광사업체 연령별 종사자 수(무급가족 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030731",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030729",
+      "TBL_NM": "관광사업체 연령별 종사자 수(자영업자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030729",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026031",
+      "TBL_NM": "관광사업체 영업개월 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026031",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026032",
+      "TBL_NM": "관광사업체 영업개월 수 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026032",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026039",
+      "TBL_NM": "관광사업체 영업시간 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026039",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026040",
+      "TBL_NM": "관광사업체 영업시간 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026040",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030711",
+      "TBL_NM": "관광사업체 온라인 거래 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030711",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030735",
+      "TBL_NM": "관광사업체 온라인 거래현황(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030735",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026037",
+      "TBL_NM": "관광사업체 일 평균 영업시간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026037",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026038",
+      "TBL_NM": "관광사업체 일 평균 영업시간(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026038",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026069",
+      "TBL_NM": "관광사업체 임시 및 일용근로자 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026069",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026070",
+      "TBL_NM": "관광사업체 임시 및 일용근로자 연령별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026070",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025988",
+      "TBL_NM": "관광사업체 자본금 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025988",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025989",
+      "TBL_NM": "관광사업체 자본금 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025989",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025994",
+      "TBL_NM": "관광사업체 전체 건물 연면적 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025994",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025996",
+      "TBL_NM": "관광사업체 전체 건물 연면적 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025996",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026065",
+      "TBL_NM": "관광사업체 전체 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026065",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026066",
+      "TBL_NM": "관광사업체 전체 연령별 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026066",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026046",
+      "TBL_NM": "관광사업체 전체 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026046",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026047",
+      "TBL_NM": "관광사업체 전체 종사자 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026047",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025977",
+      "TBL_NM": "관광사업체 조직 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025977",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025978",
+      "TBL_NM": "관광사업체 조직 형태(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025978",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025972",
+      "TBL_NM": "관광사업체 존속 기간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025972",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025973",
+      "TBL_NM": "관광사업체 존속 기간(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025973",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026048",
+      "TBL_NM": "관광사업체 종사자 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026048",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026049",
+      "TBL_NM": "관광사업체 종사자 수 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026049",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026119",
+      "TBL_NM": "관광사업체 총 매출액 대비 전자상거래 매출액 비중",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026119",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026120",
+      "TBL_NM": "관광사업체 총 매출액 대비 전자상거래 매출액 비중(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026120",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025990",
+      "TBL_NM": "관광사업체 평균 건물 연면적",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025990",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025991",
+      "TBL_NM": "관광사업체 평균 건물 연면적(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025991",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026023",
+      "TBL_NM": "관광사업체 평균 시설 투자비",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026023",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026024",
+      "TBL_NM": "관광사업체 평균 시설 투자비(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026024",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025984",
+      "TBL_NM": "관광사업체 평균 자본금",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025984",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025985",
+      "TBL_NM": "관광사업체 평균 자본금(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025985",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026044",
+      "TBL_NM": "관광사업체 휴무일 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026044",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026045",
+      "TBL_NM": "관광사업체 휴무일 수 분포(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026045",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026041",
+      "TBL_NM": "관광사업체 휴무일 여부 / 월 평균 휴무일 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026041",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026042",
+      "TBL_NM": "관광사업체 휴무일 여부 / 월 평균 휴무일 수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026042",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025965",
+      "TBL_NM": "관광사업체수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025965",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1025966",
+      "TBL_NM": "관광사업체수(지역별)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1025966",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030692",
+      "TBL_NM": "관광숙박업 건물 연면적 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030692",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026346",
+      "TBL_NM": "관광숙박업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026346",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026348",
+      "TBL_NM": "관광숙박업 사업실적 : 세부 항목별 연간 총 이용객 수(호텔업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026348",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026349",
+      "TBL_NM": "관광숙박업 사업실적 : 세부 항목별 연간 총 이용객 수(휴양콘도미니엄업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026349",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026361",
+      "TBL_NM": "관광숙박업 사업실적 : 세부 항목별 연간 판매객실 수(호텔업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026361",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026362",
+      "TBL_NM": "관광숙박업 사업실적 : 세부 항목별 연간 판매객실 수(휴양콘도미니엄업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026362",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026294",
+      "TBL_NM": "관광숙박업 사업체 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026294",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026323",
+      "TBL_NM": "관광숙박업 성별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026323",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030720",
+      "TBL_NM": "관광숙박업 세부 항목별 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030720",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026340",
+      "TBL_NM": "관광숙박업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026340",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026347",
+      "TBL_NM": "관광숙박업 연간 총 이용객 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026347",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026360",
+      "TBL_NM": "관광숙박업 연간 판매객실 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026360",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026324",
+      "TBL_NM": "관광숙박업 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026324",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026327",
+      "TBL_NM": "관광숙박업 연령별 종사자 수(기타 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026327",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026325",
+      "TBL_NM": "관광숙박업 연령별 종사자 수(상용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026325",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026326",
+      "TBL_NM": "관광숙박업 연령별 종사자 수(임시 및 일용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026326",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026853",
+      "TBL_NM": "관광편의시설업  연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026853",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026877",
+      "TBL_NM": "관광편의시설업 객실 판매 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026877",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026836",
+      "TBL_NM": "관광편의시설업 객실현황 및 최대 수용력",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026836",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030697",
+      "TBL_NM": "관광편의시설업 건물 연면적 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030697",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026851",
+      "TBL_NM": "관광편의시설업 고용형태별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026851",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026784",
+      "TBL_NM": "관광편의시설업 대표자 성별",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026784",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026875",
+      "TBL_NM": "관광편의시설업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026875",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026782",
+      "TBL_NM": "관광편의시설업 사업체 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026782",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026787",
+      "TBL_NM": "관광편의시설업 사업체 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026787",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026783",
+      "TBL_NM": "관광편의시설업 설립연도",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026783",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026852",
+      "TBL_NM": "관광편의시설업 성별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026852",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026810",
+      "TBL_NM": "관광편의시설업 시설 투자비 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026810",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026867",
+      "TBL_NM": "관광편의시설업 연간 신규 인력채용 및 퇴직 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026867",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026874",
+      "TBL_NM": "관광편의시설업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026874",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026876",
+      "TBL_NM": "관광편의시설업 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026876",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026829",
+      "TBL_NM": "관광편의시설업 연간 평균 영업개월 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026829",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026859",
+      "TBL_NM": "관광편의시설업 연령별 종사자 수(기타 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026859",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030709",
+      "TBL_NM": "관광편의시설업 연령별 종사자 수(무급가족 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030709",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026855",
+      "TBL_NM": "관광편의시설업 연령별 종사자 수(상용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026855",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026857",
+      "TBL_NM": "관광편의시설업 연령별 종사자 수(임시 및 일용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026857",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030710",
+      "TBL_NM": "관광편의시설업 연령별 종사자 수(자영업자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030710",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026830",
+      "TBL_NM": "관광편의시설업 영업개월 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026830",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026832",
+      "TBL_NM": "관광편의시설업 영업시간 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026832",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030728",
+      "TBL_NM": "관광편의시설업 온라인 거래 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030728",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026831",
+      "TBL_NM": "관광편의시설업 일 평균 영업시간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026831",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026790",
+      "TBL_NM": "관광편의시설업 자본금 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026790",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026849",
+      "TBL_NM": "관광편의시설업 전체 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026849",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026786",
+      "TBL_NM": "관광편의시설업 조직 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026786",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026785",
+      "TBL_NM": "관광편의시설업 존속 기간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026785",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026850",
+      "TBL_NM": "관광편의시설업 종사자 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026850",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026879",
+      "TBL_NM": "관광편의시설업 총 매출액 대비 온라인 거래 매출액 비중",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026879",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026792",
+      "TBL_NM": "관광편의시설업 평균 건물 연면적",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026792",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026809",
+      "TBL_NM": "관광편의시설업 평균 시설 투자비",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026809",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026788",
+      "TBL_NM": "관광편의시설업 평균 자본금",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026788",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026834",
+      "TBL_NM": "관광편의시설업 휴무일 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026834",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026833",
+      "TBL_NM": "관광편의시설업 휴무일 여부 / 월 평균 휴무일 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026833",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026586",
+      "TBL_NM": "국제회의업 개최현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026586",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026585",
+      "TBL_NM": "국제회의업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026585",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026584",
+      "TBL_NM": "국제회의업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026584",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026514",
+      "TBL_NM": "국제회의업 평균 건물 연면적",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026514",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026587",
+      "TBL_NM": "국제회의업 행사 주최 성격별 개최 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026587",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026559",
+      "TBL_NM": "국제회의업 휴무일 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026559",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1032110",
+      "TBL_NM": "내국인 대상 국내관광상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(국내외여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2022",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1032110",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1032111",
+      "TBL_NM": "내국인 대상 국내관광상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(국내외여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2022",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1032111",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026197",
+      "TBL_NM": "여행업  종사원 자격증 보유 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026197",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026248",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(국내여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026248",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026225",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026225",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026261",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 자체 개발 여행상품 매출액 비중(혼합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026261",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026249",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(국내여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026249",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026229",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026229",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026262",
+      "TBL_NM": "여행업 내국인 대상 국내관광상품 매출액 중 판매 대행 여행상품 매출액 비중(혼합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026262",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026213",
+      "TBL_NM": "여행업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026213",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026216",
+      "TBL_NM": "여행업 세부 항목별 연간 총 이용객 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026216",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026214",
+      "TBL_NM": "여행업 세부상품 판매액 및 수수료",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026214",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030716",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 비율 분포(국내외여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030716",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030717",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(국내외여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030717",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030714",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030714",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030719",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 자체 개발 여행상품 매출액 비중(혼합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030719",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030718",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(국내외여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030718",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030715",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030715",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1031315",
+      "TBL_NM": "여행업 아웃바운드 여행상품 매출액 중 판매대행 여행상품 매출액 비중(혼합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2021",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1031315",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026258",
+      "TBL_NM": "여행업 여행상품 매출액 비중(혼합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026258",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026247",
+      "TBL_NM": "여행업 여행상품 유형별 매출액 비율(국내여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026247",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026231",
+      "TBL_NM": "여행업 여행상품 유형별 매출액 비율[종합여행업]",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026231",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026212",
+      "TBL_NM": "여행업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026212",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026215",
+      "TBL_NM": "여행업 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026215",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030712",
+      "TBL_NM": "여행업 인바운드 여행상품 매출액 중 자체 개발 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030712",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1030713",
+      "TBL_NM": "여행업 인바운드 여행상품 매출액 중 판매 대행 여행상품 매출액 비율 분포(종합여행업)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2020",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1030713",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026185",
+      "TBL_NM": "여행업 종사자 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026185",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026287",
+      "TBL_NM": "여행업 총 매출액 대비 온라인 거래 매출액 비중",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026287",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_006.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026763",
+      "TBL_NM": "유원시설업 세부 항목별 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2021",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026763",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026667",
+      "TBL_NM": "카지노업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026667",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026605",
+      "TBL_NM": "카지노업 사업체 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026605",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026666",
+      "TBL_NM": "카지노업 세부 항목별 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026666",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026619",
+      "TBL_NM": "카지노업 시설 투자비 분포/평균 시설 투자비",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026619",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026635",
+      "TBL_NM": "카지노업 시설현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026635",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026665",
+      "TBL_NM": "카지노업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026665",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026668",
+      "TBL_NM": "카지노업 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026668",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026642",
+      "TBL_NM": "카지노업 연령별 종사자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026642",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026646",
+      "TBL_NM": "카지노업 연령별 종사자 수(기타 종사자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026646",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026645",
+      "TBL_NM": "카지노업 연령별 종사자 수(임시 및 일용근로자)",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026645",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1032109",
+      "TBL_NM": "테마파크업  세부 항목별 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2022",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1032109",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026747",
+      "TBL_NM": "테마파크업  연간 신규 인력채용 및 퇴직 현황",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026747",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_004.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026682",
+      "TBL_NM": "테마파크업 대표자 성별",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026682",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026765",
+      "TBL_NM": "테마파크업 매출액 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026765",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026680",
+      "TBL_NM": "테마파크업 사업체 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026680",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026681",
+      "TBL_NM": "테마파크업 설립연도",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026681",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026762",
+      "TBL_NM": "테마파크업 연간 총 매출액",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026762",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026766",
+      "TBL_NM": "테마파크업 연간 총 이용/참가자 수",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026766",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_005.3;",
+      "matched_keywords": [
+        "관광사업체조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026684",
+      "TBL_NM": "테마파크업 조직 형태",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026684",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026683",
+      "TBL_NM": "테마파크업 존속 기간",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026683",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_001.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "113",
+      "ORG_NM": "문화체육관광부",
+      "TBL_ID": "DT_113_STBL_1026720",
+      "TBL_NM": "테마파크업 휴무일 수 분포",
+      "STAT_ID": "2008052",
+      "STAT_NM": "관광산업조사",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2013",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=113&tblId=DT_113_STBL_1026720",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=O.1;O_1.2;113_10233_002.3;",
+      "matched_keywords": [
+        "관광산업조사"
+      ]
+    },
+    {
+      "ORG_ID": "110",
+      "ORG_NM": "행정안전부",
+      "TBL_ID": "DT_110001_A036",
+      "TBL_NM": "등록 관광사업체수",
+      "STAT_ID": "1976004",
+      "STAT_NM": "한국도시통계",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2023",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=110&tblId=DT_110001_A036",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=B.1;B_22.2;B_22_001.3;B_22_001_009.4;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    },
+    {
+      "ORG_ID": "110",
+      "ORG_NM": "행정안전부",
+      "TBL_ID": "TX_11006_A010",
+      "TBL_NM": "특별회계 사업별 징수실적",
+      "STAT_ID": "1986013",
+      "STAT_NM": "지방세외수입징수실적",
+      "VW_CD": "MT_ZTITLE",
+      "STRT_PRD_DE": "2005",
+      "END_PRD_DE": "2024",
+      "LINK_URL": "http://kosis.kr/statHtml/statHtml.do?orgId=110&tblId=TX_11006_A010",
+      "TBL_VIEW_URL": "https://kosis.kr/statisticsList/statisticsListIndex.do?menuId=M_01_01&vwcd=MT_ZTITLE&parmTabId=M_01_01&parentId=R.1;R_17.2;110_11006_001.3;110_11006_001_048.4;110_11006_001_048_010.5;",
+      "matched_keywords": [
+        "관광사업체"
+      ]
+    }
+  ]
+}
