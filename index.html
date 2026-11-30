@@ -11,11 +11,11 @@
 const fmt=v=>v==null?"-":Number(v).toLocaleString("ko-KR",{maximumFractionDigits:2});
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 async function init(){try{const res=await fetch("./data/tourism_dashboard.json?"+Date.now());if(!res.ok)throw Error("data/tourism_dashboard.json 파일을 찾을 수 없습니다.");const d=await res.json();const rows=d.rows||[];if(!rows.length){document.getElementById("status").textContent="아직 KOSIS API 데이터가 수집되지 않았습니다.";const n=document.getElementById("notice");n.hidden=false;n.textContent=d.message||"KOSIS API 키와 통계표 설정을 완료한 뒤 GitHub Actions에서 수동 실행하세요.";return;}
-const years=[...new Set(rows.map(r=>+r.year))].sort((a,b)=>a-b),latest=Math.max(...years),latestRows=rows.filter(r=>+r.year===latest);
+const years=[...new Set(rows.map(r=>+r.year))].sort((a,b)=>a-b),latest=Math.max(...years),latestRows=rows.filter(r=>+r.year===latest),totals=d.totals||[];
 const total=(arr,k)=>arr.reduce((s,r)=>s+(Number(r[k])||0),0);
-document.getElementById("businesses").textContent=fmt(total(latestRows,"businesses"));document.getElementById("employees").textContent=fmt(total(latestRows,"employees"));document.getElementById("revenue").textContent=fmt(total(latestRows,"revenue"));document.getElementById("unit").textContent="억원 · "+(latest===2024?"27조 6,011억 원":"연도별 공표액");
+const latestTotal=totals.find(t=>+t.year===latest)||{businesses:total(latestRows,"businesses"),employees:total(latestRows,"employees"),revenue:total(latestRows,"revenue")};document.getElementById("businesses").textContent=fmt(latestTotal.businesses);document.getElementById("employees").textContent=fmt(latestTotal.employees);document.getElementById("revenue").textContent=fmt(latestTotal.revenue);document.getElementById("unit").textContent="억원 · "+(latest===2024?"27조 6,011억 원":"연도별 공표액");
 document.getElementById("status").textContent="최신 수록 연도: "+latest+"년 · 자료 기준: 관광진흥법 · 업데이트: "+(d.updated_at||"확인 불가")+" · 출처: 국가지표체계";
-const annual=years.map(y=>{const a=rows.filter(r=>+r.year===y);return {year:y,b:total(a,"businesses"),r:total(a,"revenue")}});
+const annual=years.map(y=>{const a=rows.filter(r=>+r.year===y),t=totals.find(z=>+z.year===y);return {year:y,b:t?t.businesses:total(a,"businesses"),r:t?t.revenue:total(a,"revenue")}});
 const base={responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{beginAtZero:true}}};
 new Chart(document.getElementById("bChart"),{type:"line",data:{labels:annual.map(x=>x.year),datasets:[{data:annual.map(x=>x.b),borderColor:"#2357d8",backgroundColor:"#2357d822",fill:true,tension:.25}]},options:base});
 new Chart(document.getElementById("rChart"),{type:"bar",data:{labels:annual.map(x=>x.year),datasets:[{data:annual.map(x=>x.r),backgroundColor:"#0d9488"}]},options:base});
