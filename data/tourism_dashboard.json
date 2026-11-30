@@ -1,0 +1,7 @@
+{
+  "source": "KOSIS 국가통계포털 OpenAPI",
+  "latest_year": null,
+  "updated_at": null,
+  "rows": [],
+  "message": "KOSIS API 인증키와 통계표 ID를 설정한 후 GitHub Actions에서 수집을 실행하세요."
+}
