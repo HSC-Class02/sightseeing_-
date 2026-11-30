@@ -1,0 +1,23 @@
+KOSIS SETUP CHECKLIST
+
+1. KOSIS OpenAPI key:
+   GitHub Settings > Secrets and variables > Actions > Secrets
+   Name: KOSIS_API_KEY
+
+2. Variables:
+   KOSIS_ORG_ID = [KOSIS table institution code]
+   KOSIS_TBL_ID = [KOSIS table ID]
+   KOSIS_OBJ_L1 = ALL (replace with the table's nationwide code if needed)
+   KOSIS_ITM_ID = ALL (replace with selected item code(s) if needed)
+   KOSIS_START_YEAR = 2019
+   KOSIS_END_YEAR = [blank for current year]
+   KOSIS_PRD_SE = Y
+   KOSIS_UNIT = [exact unit shown in the table metadata]
+
+3. Use KOSIS OpenAPI URL generator:
+   https://sso.kosis.kr/openapi/devGuide/devGuide_0201List.do
+
+4. Verify table title, organization ID, table ID, classification codes, item codes,
+   annual frequency, nationwide category and revenue unit before running the workflow.
+
+Never paste the API key into source code, README, CSV or public issues.
