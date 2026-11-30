@@ -23,13 +23,13 @@ Settings → Secrets and variables → Actions → **Variables**에 등록:
 
 **중요:** 통계표 ID/분류/항목 코드는 표마다 다릅니다. 임의의 코드를 사용하면 다른 통계가 나오거나 조회가 실패합니다. 인증키만으로 자동으로 올바른 표를 확정할 수 없으므로 KOSIS URL 생성 화면에서 확인한 코드를 Variables에 입력해야 합니다.
 
-## 3. 자동 수집
+## 3. 통계표 후보 자동 검색\n- 먼저 Settings에서 KOSIS_API_KEY를 등록합니다.\n- Actions → `Find KOSIS Tourism Statistics Table` → Run workflow를 실행합니다.\n- 검색 결과는 `data/kosis_table_candidates.json`에 저장됩니다. 표 제목, 기관 ID, 통계표 ID, 수록기간을 확인한 뒤 Variables에 ORG_ID/TBL_ID를 입력합니다.\n- 후보 검색은 자동으로 비슷한 표를 찾아줄 뿐, 전국 사업체 수·종사자 수·매출액을 모두 포함하는지 사람이 표 설명과 항목/분류를 확인해야 합니다.\n\n## 4. 자동 수집
 - 매주 월요일 오전 6시 23분(한국시간)에 실행됩니다.
 - Actions → `KOSIS Tourism Statistics Auto Update` → Run workflow로 수동 실행할 수 있습니다.
 - 성공 시 `data/kosis_raw.json`, `data/tourism_dashboard.json`, `data/tourism_stats.csv`를 갱신하고 커밋합니다.
 - API 오류나 항목 식별 실패 시 workflow가 실패하며 기존 데이터는 유지됩니다.
 
-## 4. 대시보드 공개
+## 5. 대시보드 공개
 Settings → Pages → Build and deployment → Source: **GitHub Actions**. 배포 workflow가 완료되면 Pages URL에서 확인합니다.
 
 ## 공식 문서
